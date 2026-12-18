@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "SleeveMark · RYM 专辑评分",
+  "version": "0.3.0",
+  "description": "在 Spotify 网页版匹配 RYM 历史均分。内置两条示例，其他评分可以从已打开的 RYM 专辑页手动保存。",
+  "permissions": ["storage","activeTab","scripting"],
+  "host_permissions": ["https://sleevemark.xscape918.chatgpt.site/*"],
+  "background": {"service_worker":"sync.js"},
+  "action": {"default_popup":"popup.html","default_title":"SleeveMark"},
+  "icons":{"16":"16.png","32":"32.png","48":"48.png","128":"128.png"},
+  "content_scripts":[{"matches":["https://open.spotify.com/*"],"js":["keys.js","spotify.js"],"css":["badge.css"]}]
+}

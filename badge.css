@@ -1,0 +1,41 @@
+a[data-rym-local] {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  align-self: center;
+  box-sizing: border-box;
+  gap: 6px;
+  width: max-content;
+  height: 29px;
+  padding: 0 10px;
+  background: #111315eb;
+  color: #fafbfc !important;
+  border: 1px solid #ffffff49;
+  border-radius: 20px;
+  font: 700 14px/1 system-ui,sans-serif;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  vertical-align: middle;
+  text-decoration: none !important;
+  cursor: pointer;
+  pointer-events: auto;
+  letter-spacing: 0;
+  margin-inline: 8px;
+}
+a[data-rym-local] > small { font: 750 10px/1 system-ui,sans-serif; letter-spacing: .055em; color: #b1ceff }
+a[data-rym-local]::after { content: "↗"; font: 600 12px/1 system-ui; color: #c0c6ce }
+a[data-rym-local]:hover, a[data-rym-local]:focus-visible { background: #253853; border-color: #b1ceff }
+.rym-local-parent { position: relative !important }
+a[data-rym-local="card"] {
+  position: absolute;
+  z-index: 5;
+  inset: 9px auto auto 9px;
+  margin: 0;
+  height: 25px;
+  font-size: 12px;
+  padding-inline: 8px;
+  gap: 4px;
+  box-shadow: 0 1px 5px #0003;
+}
+a[data-rym-local="card"]::after { display: none }

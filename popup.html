@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>SleeveMark</title>
+<style>
+*{box-sizing:border-box}body{width:346px;margin:0;padding:20px;background:#faf9f4;color:#191a18;font:14px/1.65 system-ui}
+header,.row{display:flex;align-items:center;gap:8px;font-weight:650}header{font:700 23px Arial;letter-spacing:-1.2px;border-bottom:1px solid #cbc9c2;padding-bottom:14px}header small{margin-left:auto;font:12px monospace}
+p{color:#51514d;margin:10px 0}a{color:#3047e8;text-decoration:none}label{display:block;margin:7px 0}input:not([type=checkbox]){font:inherit;width:100%;padding:5px 8px; border:1px solid #ccc;border-radius:5px}
+button{border:0;border-radius:9px;cursor:pointer;font:600 14px system-ui;background:#3047e8;color:white;padding:10px 14px}button:disabled{opacity:.55}#clear{background:transparent;color:#6a4137;padding:4px 0;margin-left:auto}
+#status{color:#2844b9}footer{margin-top:10px;border-top:1px solid #cacac3;padding-top:10px}
+</style>
+<header><img src="32.png" width="30" alt="">SleeveMark<small>0.3.0</small></header>
+<p id="total"></p>
+<p id="help">打开 RYM 专辑页后，点击下方按钮读取这一页的社区均分。核对艺人和专辑名与 Spotify 一致后，再保存到本机。</p>
+<button id="read">读取当前 RYM 专辑</button>
+<form hidden>
+<label>艺人<input id="artist" required maxlength="250"></label>
+<label>专辑<input id="album" required maxlength="350"></label>
+<label>RYM 社区均分<input id="score" type="number" step="0.01" min="0.5" max="5" required></label>
+<button>保存到本机</button>
+</form>
+<p id="status" role="status"></p>
+<footer>
+<div class="row"><label><input id="sync" type="checkbox" disabled> 更新公开示例</label><button id="clear" disabled>清空个人记录</button></div>
+<a href="https://sleevemark.xscape918.chatgpt.site/privacy.html" target="_blank" rel="noreferrer">隐私说明</a>
+</footer>
+<script src="keys.js"></script><script src="popup.js"></script></html>

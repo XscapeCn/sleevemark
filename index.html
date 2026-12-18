@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>SleeveMark · 在 Spotify 上看 RYM 评分</title>
+<meta name="description" content="Spotify 网页版的 RYM 评分扩展。浏览专辑时显示本机保存的 RYM 均分，点击评分打开乐评页。">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="site.css"></head>
+<body>
+<header><a class="brand" href="./"><img width="36" height="36" src="mark.svg" alt="">SleeveMark</a>
+<nav><a href="#how">使用方式</a><a href="#install">安装指南</a><a href="privacy.html">隐私说明</a><a href="SleeveMark-source.zip" download>下载源码</a></nav></header>
+<main>
+<section class="hero">
+<div><div class="eyebrow">CHROME　 /　桌面测试版 0.3.0</div>
+<h1>听专辑时，<br>顺手看<span>评分。</span></h1>
+<p>把你看过的 RYM 均分留在 Spotify 网页版。<br>下次遇到同一张专辑，点分数就能重读乐评。</p>
+<a class="button" href="SleeveMark-0.3.0.zip" download>下载 Chrome 测试版</a>
+<p class="hint">需手动安装 · 内置两张历史示例，其余专辑自行保存</p>
+</div>
+<div class="demo">
+<div class="art" id="art">
+<div class="vinyl"><div></div></div>
+<div class="cover"><div class="pattern"></div><div class="sleeve"><b id="title">Fever</b><small id="artist">Kylie Minogue</small></div>
+<a class="badge" title="打开 RYM 专辑页" href="https://rateyourmusic.com/release/album/kylie/fever/" rel="noreferrer" target="_blank">RYM <strong>3.73</strong></a>
+</div></div>
+<div class="controls"><small>示意封面 · 历史均分　<span id="date">2023</span></small>
+<button aria-label="切换示例">换一张</button></div></div>
+</section>
+<section id="how"><article><em>SPOTIFY</em><h2>先试一张专辑</h2><p>安装后刷新 Spotify 网页版，打开 <a href="https://open.spotify.com/album/4WzTXHp8bVKkKNu3UQ2Fqu" target="_blank" rel="noreferrer">Kylie Minogue《Fever》</a>。艺人名旁边会显示 RYM 历史均分。</p></article>
+<article><em>RATE YOUR MUSIC</em><h2>保存你关心的分数</h2><p>未收录的专辑可点「搜索 RYM」。打开正确的专辑详情页，点击扩展图标，读取社区均分，核对名称后保存。</p></article>
+<article><em>YOUR LIBRARY</em><h2>回到 Spotify</h2><p>已保存的均分会出现在匹配的专辑页和艺人专辑卡片上。点击分数打开 RYM。再次保存即可更新。</p></article></section>
+<section id="install"><h2>在桌面 Chrome 安装</h2>
+<ol><li>下载并解压 <a href="SleeveMark-0.3.0.zip" download>SleeveMark 0.3.0</a>，将文件夹移到可以长期保留的位置。</li>
+<li>在地址栏输入 <code>chrome://extensions</code>，打开「开发者模式」。</li>
+<li>点击「加载已解压的扩展程序」，选择包含 <code>manifest.json</code> 的文件夹。刷新 Spotify 网页版。</li></ol>
+<p>当前为独立测试版，尚未在 Chrome 网上应用店上架。可先<a href="SleeveMark-source.zip" download>查看源代码</a>，只安装你信任的扩展。</p></section>
+<section id="release"><h2>评分从哪里来？</h2><p>公开样例只有两张。《Fever》的 3.73 来自 <a href="https://github.com/CloudLun/music-trends/blob/619a5e55a83911956d2732a38042fbd40b2f0645/static/media/albumsFinal.04f851cf6192756a6e8e.csv">CloudLun 2023 年存档</a>。《The Mix》的 3.47 来自 <a href="https://www.namu.moe/w/The%20Mix">Namu 转引的 RYM 评分</a>，记录日期未知。两者都可能与当前均分不同。</p><p>扩展没有接入 RYM 全量数据库。个人记录只保存在本机。网络无法访问 RYM 时，仍能看到已有评分，但无法打开乐评或读取新分数。</p></section>
+</main>
+<footer>SleeveMark　·　独立项目，与 Spotify、Rate Your Music 无隶属关系。<a href="privacy.html">隐私说明</a></footer>
+<script src="site.js"></script></body></html>
